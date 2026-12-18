@@ -1,13 +1,13 @@
 # Final-Project- Go/No-Go Task - Inhibitory Control
-Description
+Description:
 This is a Go/No-Go task made using PsychoPy Coder for a programming final project. The purpose of this task is to measure inhibitory control- the ability for one to pause or suppress actions that does not yield effective results. In this task, the participants will see a colour-filled circle on every trial. Each colour is matched with a ‘go’ and ‘no-go’ instruction. They are instructed to press the space bar to indicate their ‘go’ response  and not press anything for the other colour (no-go).
 The task includes a practice block followed by two main blocks and takes around two minutes in total. The experiment also includes a script to record hits, misses, reaction time in a csv file, cleans the data, and saves a summary table and plot figures. 
 
-Background
+Background:
 Inhibitory control is the ability enabling people to hold back on actions that are automatic or do not lead to valuable results. The Go/No-Go task is executed to measure cognitive outcomes like inhibitory control. The extent to which a person shows inhibitory control can be measured by their performance on the task, when pressing on a no-go trial, i.e., a false alarm, could suggest a lack of ability to stop themselves. 
 Inhibitory control is deeply influenced by everyday processes, where bodily functioning can alter or lead to deterioration of cognitive processes. For instance, a meta-analysis that included 24 studies revealed how sleep deprivation had a moderately negative effect on inhibitory control measured using this very task (Choong et al., 2024). 
 
-Hypothesis
+Hypothesis:
 Participants will show lesser accuracy on the no-go trials when compared to the go trials, as holding a response requires greater inhibitory control. 
 
 Task Design:
@@ -21,7 +21,7 @@ Key responses include:
 ‘Space’ - indicate ‘go’ responses, start trial, continue trial after break and finish experiment
 ‘Escape’- quit the experiment
 
-Practice trials
+Practice trials:
 The block for practice contains 4 trials with the coloured circles presented in random order.
 Structure:
 Instructions for practice session
@@ -30,7 +30,7 @@ Orange/Blue circles displayed for 0.8 sec
 Participant responses (space bar/no key)
 Feedback for 1 sec ( "Correct!", "Too slow - press SPACE!")
 
-Experimental trials
+Experimental trials:
 The experimental trials are 16 in number with 2 blocks, and also includes a short break between these blocks.The participant presses the space bar to continue the experiment after the break. 
 Structure: 
 Text saying the experiment now starts 
@@ -92,5 +92,5 @@ The Accuracy by Condition figure displays accuracy across both ‘go’ and ‘n
 
 The Distribution of Reaction Times figure displays the correct go responses and their frequencies. The responses yielded an average of 0.48 sec while responding. This shows that the go responses were fast but not speedy to make guesses. - <img width="554" height="454" alt="rt_distribution" src="https://github.com/user-attachments/assets/07d93b8c-d032-4214-a345-4fd8a7a2ea50" />
 
-References 
+References: 
 Choong, S. Y., Byrne, J. E., Drummond, S. P., Rispoli-Yovanovic, M., Jones, A., Lum, J. A., & Staiger, P. K. (2025). A meta-analytic investigation of the effect of sleep deprivation on inhibitory control. Sleep medicine reviews, 80, 102042.

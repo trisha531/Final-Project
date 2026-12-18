@@ -1,13 +1,13 @@
 # Final-Project- Go/No-Go Task - Inhibitory Control
-Description:
+Description-
 This is a Go/No-Go task made using PsychoPy Coder for a programming final project. The purpose of this task is to measure inhibitory control- the ability for one to pause or suppress actions that does not yield effective results. In this task, the participants will see a colour-filled circle on every trial. Each colour is matched with a ‘go’ and ‘no-go’ instruction. They are instructed to press the space bar to indicate their ‘go’ response  and not press anything for the other colour (no-go).
 The task includes a practice block followed by two main blocks and takes around two minutes in total. The experiment also includes a script to record hits, misses, reaction time in a csv file, cleans the data, and saves a summary table and plot figures. 
 
-Background:
+Background-
 Inhibitory control is the ability enabling people to hold back on actions that are automatic or do not lead to valuable results. The Go/No-Go task is executed to measure cognitive outcomes like inhibitory control. The extent to which a person shows inhibitory control can be measured by their performance on the task, when pressing on a no-go trial, i.e., a false alarm, could suggest a lack of ability to stop themselves. 
 Inhibitory control is deeply influenced by everyday processes, where bodily functioning can alter or lead to deterioration of cognitive processes. For instance, a meta-analysis that included 24 studies revealed how sleep deprivation had a moderately negative effect on inhibitory control measured using this very task (Choong et al., 2024). 
 
-Hypothesis:
+Hypothesis-
 Participants will show lesser accuracy on the no-go trials when compared to the go trials, as holding a response requires greater inhibitory control. 
 
 Task Design:

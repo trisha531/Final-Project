@@ -88,6 +88,7 @@ The results include data from 5 participants recorded under IDs 001-005
 [condition_summary.csv](https://github.com/user-attachments/files/36540090/condition_summary.csv)
 
 The conditions summary file generated showcases the summarization of accuracy while performing the task, and records the mean and standard deviation in accuracy across both conditions.  
+
 The Accuracy by Condition figure displays accuracy across both ‘go’ and ‘no-go’ conditions. The accuracy was lower on the  no-go trials, thereby leaning towards the hypothesis. Two participants showed equal accuracy within a condition, therefore the dots with the same value overlap. - <img width="640" height="480" alt="accuracy_by_condition" src="https://github.com/user-attachments/assets/728dff09-93f4-409d-9681-b5bb13b3ce0b" />
 
 The Distribution of Reaction Times figure displays the correct go responses and their frequencies. The responses yielded an average of 0.48 sec while responding. This shows that the go responses were fast but not speedy to make guesses. - <img width="554" height="454" alt="rt_distribution" src="https://github.com/user-attachments/assets/07d93b8c-d032-4214-a345-4fd8a7a2ea50" />
